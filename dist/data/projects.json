@@ -2012,5 +2012,51 @@
     "provenance": "제작사 Framestore가 공식 YouTube 채널에 공개한 시리즈 VFX 브레이크다운 릴을 기준으로 분석했습니다. 소스 1920×1080, 24fps(AV1), 약 1분 31초입니다. 릴 설명은 VFX 슈퍼바이저 일리아 아파나시예프와 CG 슈퍼바이저 클레어 장의 이름과 함께 불곰, 바이코누르 우주기지 재현, 풀 CG N1·소유즈 로켓, 발사 시뮬레이션을 언급하지만 숏별 담당·도구는 밝히지 않았습니다. 화면에는 작은 Framestore 워터마크뿐이라 VFX 관찰은 결과 → 촬영 판(초록 들판·초록 막과 주황 추적 표식·빈 평원) → 질감 없는 흰색·회색·파란 렌더 → 결과로 바뀌는 순서와 판의 내용으로만 판단했습니다. 감독·제작 정보는 릴 설명에 없습니다. 촬영 플레이트·EXR·카메라 트래킹 원본을 보유한 분석은 아닙니다.",
     "method": "전체 1초 표본(시트 4장)을 보고 3–87초를 0.5초 표본(보드 6장)으로, 0–3.4초를 0.25초로, 애매한 경계(41.25–42.5초·72–73.5초)를 0.125초로 다시 보며 장면 변화 후보 검출(문턱 0.08)과 대조해 숏을 나눴습니다. 후보는 어두운 화면 사이와 와이프·디졸브 경계(약 41.7·72.6초)를 놓쳐 촘촘한 시트로 근사했습니다. 끝의 Framestore 로고(약 86.63초 이후)는 제외했습니다. 28개 기록 중 공정이 보이지 않는 '결과만 공개'는 9개이고, 공정이 보이는 19개 안에서도 판이 화면에 떠 있는 시간은 본문의 약 절반 안팎입니다. 숏 경계는 본편 EDL이 아니며 AI 생성·유료 크레딧은 쓰지 않았습니다.",
     "media": "https://vfx-notes-media.meandfree23.workers.dev/"
+  },
+  {
+    "id": "the-eternaut-scanline-miagui",
+    "number": "041",
+    "title": "더 이터너트 · 폐차 산이 된 도시와 기관차 충돌",
+    "english": "The Eternaut · A City Turned Into a Mountain of Wrecked Cars and a Locomotive Crash",
+    "year": "2025",
+    "format": "시리즈",
+    "director": "릴 설명에 없음",
+    "studio": "Scanline VFX · Miagui",
+    "date": "2026.12.02",
+    "duration": 82.916667,
+    "tags": [
+      "3D 환경",
+      "군중",
+      "CG 탈것",
+      "CG 생물",
+      "CG 소품",
+      "대기·연기·불"
+    ],
+    "description": "Netflix 시리즈 〈The Eternaut〉(O Eternauta) 시즌 피날레의 Miagui·Scanline VFX 공식 브레이크다운 릴이다. 릴 설명은 눈 덮인 부에노스아이레스, 거대한 딱정벌레, 50개의 풀 CG 숏을 언급한다. 화면에는 질감 없는 흰색·회색 3D, 흰 바닥 위 에셋 회전, 결과와 판을 나눈 세로 경계, 색으로 구분한 시뮬레이션 버퍼가 길게 이어져 폐차 도시와 기관차 충돌이 어떤 층으로 쌓였는지 보여 준다.",
+    "summary": "흰 판 위에 폐차 더미를 먼저 깔고, 건물·열차·딱정벌레·승용차를 에셋 판으로 모은 뒤, 회색 시뮬레이션에서 기관차 충돌의 무너짐을 완성하는 과정을 스물세 개 기록으로 읽습니다.",
+    "cuts": "data/the-eternaut-scanline-miagui-cuts.json",
+    "thumbBase": "assets/thumbs/the-eternaut-scanline-miagui",
+    "video": "https://www.youtube.com/watch?v=BPCSEXeaLNc",
+    "hero": "ET06",
+    "featured": [
+      "ET06",
+      "ET10",
+      "ET11",
+      "ET14",
+      "ET18",
+      "ET22"
+    ],
+    "analysis": "data/the-eternaut-scanline-miagui-analysis.md",
+    "csv": "data/the-eternaut-scanline-miagui-clips.csv",
+    "sources": [
+      {
+        "title": "Eyeline · 공식 YouTube 릴",
+        "note": "The Eternaut: VFX Breakdown by Scanline VFX & Miagui · 2025-07-06 공개 / 분석 타임코드 기준",
+        "url": "https://www.youtube.com/watch?v=BPCSEXeaLNc"
+      }
+    ],
+    "provenance": "Eyeline 공식 YouTube 채널이 공개한 시리즈 VFX 브레이크다운 릴(Miagui·Scanline VFX 제작분)을 기준으로 분석했습니다. 소스 1920×1080, 24fps(H.264), 약 1분 23초입니다. 릴 설명은 눈 덮인 부에노스아이레스, 거대한 딱정벌레, 시즌 피날레의 50개 풀 CG 숏을 언급하지만 숏별 담당·도구는 밝히지 않았습니다. 화면에는 작은 MIAGUI | SCANLINE VFX 워터마크와 에셋 판의 색 차트뿐이라 VFX 관찰은 질감 없는 흰색·회색 3D, 에셋 회전, 세로 경계, 색 구분 버퍼, 결과의 순서와 판의 내용으로만 판단했습니다. 감독 정보는 릴 설명에 없습니다. 촬영 플레이트·EXR·카메라 트래킹 원본을 보유한 분석은 아닙니다.",
+    "method": "전체 1초 표본(시트 3장)을 보고 12.5–21초·30–42초·54–69초를 0.5초 표본으로 다시 보며 장면 변화 후보 검출(문턱 0.08)과 대조해 숏을 나눴습니다. 후보는 와이프·모션 블러·빛 번짐 구간에서 여러 번 겹쳐 시각 확인으로 정리했고, 경계는 근사입니다. 앞의 제목 카드(0–5.25초)와 끝의 로고 카드(약 80.25초 이후)는 제외했습니다. 23개 기록 중 공정이 보이지 않는 '결과만 공개'는 7개입니다. 숏 경계는 본편 EDL이 아니며 AI 생성·유료 크레딧은 쓰지 않았습니다.",
+    "media": "https://vfx-notes-media.meandfree23.workers.dev/"
   }
 ]
