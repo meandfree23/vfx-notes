@@ -2833,8 +2833,54 @@
     "media": "https://vfx-notes-media.meandfree23.workers.dev/"
   },
   {
-    "id": "mickey-17-dneg",
+    "id": "house-of-the-dragon-s2-rodeo-fx",
     "number": "059",
+    "title": "하우스 오브 더 드래곤 시즌 2 · 푸른 막 위의 기수와 구름 위 용, 회색 판에서 자라는 해안 도시와 얼음 절벽",
+    "english": "House of the Dragon Season 2 · VFX Breakdown",
+    "year": "2024",
+    "format": "시리즈",
+    "director": "시리즈(릴 설명에 감독 표기 없음)",
+    "studio": "Rodeo FX",
+    "date": "2026.12.17",
+    "makeupOn": "2026.12.22",
+    "duration": 253.0,
+    "tags": [
+      "3D 환경",
+      "CG 생물",
+      "블루스크린",
+      "세트 확장",
+      "디지털 대역"
+    ],
+    "description": "〈하우스 오브 더 드래곤〉 시즌 2의 Rodeo FX 공식 VFX 브레이크다운 릴이다. 릴 설명은 시즌 2에서 환경과 세 마리 용(Vermax, Moondancer, Silverwing)을 만들었고 현장 촬영분과 CG를 섞었다고 소개한다. 화면에는 푸른 막과 장비 위에 앉은 기수, 세로선이 지나가는 와이프, 회색 단색의 용과 도시 모델, 색표가 붙은 건물 모델, 촬영장 드론 사진이 계속 나오고 완성 숏은 일부뿐이다. 용 비행·해안 도시·얼음 절벽·동굴이 중심이다.",
+    "summary": "푸른 막 위에서 흔들리는 기수가 용의 등으로 이어지는 와이프, 회색 단색 도시가 건물로 채워지는 순서, 촬영 세트가 얼음 절벽 안에서 작아지는 분할 화면, 푸른 공이 붉은 사과로 바뀌는 바구니를 마흔여덟 개 기록으로, 공정이 보이는 순간과 결과만 나온 순간을 구분해 읽습니다.",
+    "cuts": "data/house-of-the-dragon-s2-rodeo-fx-cuts.json",
+    "thumbBase": "assets/thumbs/house-of-the-dragon-s2-rodeo-fx",
+    "video": "https://www.youtube.com/watch?v=e7NkoWdMjyE",
+    "hero": "HD13",
+    "featured": [
+      "HD13",
+      "HD07",
+      "HD20",
+      "HD28",
+      "HD47",
+      "HD26"
+    ],
+    "analysis": "data/house-of-the-dragon-s2-rodeo-fx-analysis.md",
+    "csv": "data/house-of-the-dragon-s2-rodeo-fx-clips.csv",
+    "sources": [
+      {
+        "title": "Rodeo FX · 공식 YouTube 릴",
+        "note": "House of the Dragon Season 2 VFX Breakdown by Rodeo FX · 2024-08-20 공개 / 분석 타임코드 기준",
+        "url": "https://www.youtube.com/watch?v=e7NkoWdMjyE"
+      }
+    ],
+    "provenance": "Rodeo FX 공식 YouTube 채널이 공개한 시리즈 VFX 브레이크다운 릴을 기준으로 분석했습니다. 소스 1920×1080, 24fps, 약 4분 13초입니다. 감독 표기는 릴 설명에 없어 '시리즈(릴 설명에 감독 표기 없음)'로 적었습니다. 릴 설명이 말한 범위(시즌 2의 환경과 세 마리 용 Vermax·Moondancer·Silverwing, 현장 촬영분과 CG의 결합)는 그대로 옮겼고, 화면에는 모델 칸의 색표와 구체 표시 외에 공정 라벨이 없어 와이프·푸른 막·회색 판·분할선의 내용과 순서로만 공정을 읽었습니다. 각 칸이 어떤 렌더 패스인지와 개별 소프트웨어, 어느 숏이 어느 용인지는 확정하지 않았습니다.",
+    "method": "전체 1초 표본(시트 9장)과 범위 시트 2장(124.5–134초 0.35초 간격, 178.5–192.5초 0.5초 간격)을 보고 장면 변화 후보 검출(문턱 0.08)과 대조해 경계를 맞췄습니다. 세로 와이프가 많고 느려 검출이 듬성한 곳은 대부분 시각으로 나눈 근사입니다. 앞의 로고 카드(4초 이전)와 끝 로고 카드(247초 이후)는 제외했습니다. 한 기록에 여러 숏이 묶인 곳이 있어 정확한 숏 수는 달라질 수 있습니다. 48개 기록 중 공정이 보이는 기록은 44개이고 나머지는 완성 숏만 나옵니다. 숏 기준 공정 비율은 어림 약 85% 이상으로 기준을 넘습니다.",
+    "media": "https://vfx-notes-media.meandfree23.workers.dev/"
+  },
+  {
+    "id": "mickey-17-dneg",
+    "number": "060",
     "title": "미키 17 · 눈보라 속 거대 선체와 크리퍼 떼, 터닝테이블 생물 모델과 버섯구름",
     "english": "Mickey 17 · Giant Hull in a Blizzard and the Creeper Swarm, Turntable Creature Models and the Mushroom Cloud",
     "year": "2025",
@@ -2879,7 +2925,7 @@
   },
   {
     "id": "avengers-infinity-war-framestore",
-    "number": "060",
+    "number": "061",
     "title": "어벤져스: 인피니티 워 · 파란 막 앞 맨해튼 거리, 회색 도시 모델, 대역 갑옷과 선체 낙하",
     "english": "Avengers: Infinity War · VFX Breakdown",
     "year": "2018",
@@ -2924,7 +2970,7 @@
   },
   {
     "id": "mandalorian-grogu-image-engine",
-    "number": "061",
+    "number": "062",
     "title": "만달로리안 & 그로구 · 늪지 오두막의 회색 모델과 털 덮인 거대 생물, 새장 달린 술집과 무기고의 와이어프레임",
     "english": "The Mandalorian & Grogu · Breakdown Reel",
     "year": "2026",
