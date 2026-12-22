@@ -2970,8 +2970,54 @@
     "media": "https://vfx-notes-media.meandfree23.workers.dev/"
   },
   {
-    "id": "avengers-infinity-war-framestore",
+    "id": "mission-impossible-dead-reckoning-ilm",
     "number": "062",
+    "title": "미션 임파서블: 데드 레코닝 파트 원 · 절벽에 매달린 객차와 터널 속 열차, 회색 판에서 완성되는 산길 오토바이",
+    "english": "Mission: Impossible – Dead Reckoning Part One · VFX Breakdown",
+    "year": "2023",
+    "format": "영화",
+    "director": "릴 설명 표기: Chris McQuarrie(톰 크루즈 주연 액션 어드벤처)",
+    "studio": "Industrial Light & Magic",
+    "date": "2026.12.20",
+    "makeupOn": "2026.12.22",
+    "duration": 249.4,
+    "tags": [
+      "CG 탈것",
+      "3D 환경",
+      "그린스크린",
+      "세트 확장",
+      "배경 교체"
+    ],
+    "description": "〈미션 임파서블: 데드 레코닝 파트 원〉의 ILM 공식 'Behind the Magic' 브레이크다운 릴이다. 릴 설명은 ILM이 이 영화의 시각효과를 맡았다고 소개한다. 화면에는 세로선이 지나가는 와이프, 초록·푸른 막 위의 촬영본, 회색 단색의 터널·절벽·도로 모델, 검은 바탕에 인셋이 쌓이는 레이어 순서, 분할 비교가 계속 나오고 완성 숏은 일부뿐이다. 달리는 증기기관차와 터널, 절벽에 매달린 객차, 사막의 기마 행렬, 산길 오토바이가 중심이다.",
+    "summary": "기차 지붕 위 인물 뒤로 와이프선이 지나가는 순서, 촬영장의 작은 초록 패널 세트가 회색 절벽 모델을 거쳐 숲 절벽으로 자라는 인셋, 푸른 객차 촬영본이 CG 배경 속에 놓이는 순서, 레일 위에 엎드린 인물 숏이 여러 인셋으로 쌓이는 과정, 회색 도로 모델이 산길 오토바이 숏으로 질감이 입혀지는 변화를 마흔세 개 기록으로, 공정이 보이는 순간과 결과만 나온 순간을 구분해 읽습니다.",
+    "cuts": "data/mission-impossible-dead-reckoning-ilm-cuts.json",
+    "thumbBase": "assets/thumbs/mission-impossible-dead-reckoning-ilm",
+    "video": "https://www.youtube.com/watch?v=i7bDencRrlg",
+    "hero": "MI14",
+    "featured": [
+      "MI14",
+      "MI16",
+      "MI36",
+      "MI33",
+      "MI07",
+      "MI28"
+    ],
+    "analysis": "data/mission-impossible-dead-reckoning-ilm-analysis.md",
+    "csv": "data/mission-impossible-dead-reckoning-ilm-clips.csv",
+    "sources": [
+      {
+        "title": "Industrial Light & Magic · 공식 YouTube 릴",
+        "note": "Behind the Magic | The Visual Effects of Mission: Impossible – Dead Reckoning Part One · 2024-01-14 공개 / 분석 타임코드 기준",
+        "url": "https://www.youtube.com/watch?v=i7bDencRrlg"
+      }
+    ],
+    "provenance": "Industrial Light & Magic 공식 YouTube 채널이 공개한 영화 VFX 브레이크다운 릴을 기준으로 분석했습니다. 소스 1920×1080, 24fps, 약 4분 9초입니다. 감독은 릴 설명의 표기(Chris McQuarrie)를 그대로 옮겼습니다. 화면에는 ILM 로고 표시 외에 공정 라벨이 없어 와이프·초록/푸른 막·회색 판·분할선·검은 바탕 인셋의 내용과 순서로만 공정을 읽었습니다. 각 칸이 어떤 렌더 패스인지, 어느 숏을 ILM이 맡았는지와 개별 소프트웨어는 확정하지 않았습니다.",
+    "method": "전체 1초 표본(시트 9장)을 보고 장면 변화 후보 검출(문턱 0.1)과 대조해 경계를 맞췄습니다. 와이프와 번쩍임이 많아 검출에 잡음이 크므로 대부분 육안으로 나눈 근사입니다. 앞의 검은 화면(1.5초 이전)과 끝 로고 카드(243초 이후)는 제외했습니다. 한 기록에 여러 숏이 묶인 곳이 있어 정확한 숏 수는 달라질 수 있습니다. 43개 기록 중 공정이 보이는 기록은 33개이고 나머지는 완성 숏만 나옵니다. 숏 기준 공정 비율은 어림 70% 안팎으로 기준을 넘습니다.",
+    "media": "https://vfx-notes-media.meandfree23.workers.dev/"
+  },
+  {
+    "id": "avengers-infinity-war-framestore",
+    "number": "063",
     "title": "어벤져스: 인피니티 워 · 파란 막 앞 맨해튼 거리, 회색 도시 모델, 대역 갑옷과 선체 낙하",
     "english": "Avengers: Infinity War · VFX Breakdown",
     "year": "2018",
@@ -3016,7 +3062,7 @@
   },
   {
     "id": "mandalorian-grogu-image-engine",
-    "number": "063",
+    "number": "064",
     "title": "만달로리안 & 그로구 · 늪지 오두막의 회색 모델과 털 덮인 거대 생물, 새장 달린 술집과 무기고의 와이어프레임",
     "english": "The Mandalorian & Grogu · Breakdown Reel",
     "year": "2026",
