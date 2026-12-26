@@ -3239,5 +3239,50 @@
     "provenance": "Rodeo FX 공식 YouTube 채널이 공개한 영화 VFX 브레이크다운 릴을 기준으로 분석했습니다. 소스 1920×1080, 24fps, 약 2분 39초입니다. 릴 설명에 감독 표기가 없어 적지 않았습니다. 화면에는 Rodeo FX 표시와 에셋 이름(CAL·SNOWCAT·GARCIA·KRAMPUS·PENGUIN) 외에 공정 라벨이 없어 와이프·분할 배치·회색 모델·파란 막의 내용과 순서로만 공정을 읽었습니다. 각 칸이 어떤 렌더 패스인지와 개별 소프트웨어는 확정하지 않았습니다.",
     "method": "전체 1초 표본(시트 6장)과 0.5초 범위 시트 11장을 보고 장면 변화 후보 검출(문턱 0.1)과 대조해 경계를 맞췄습니다. 경계는 시각 근사이고 여러 숏을 묶은 기록이 있습니다. 앞의 검은 화면(1.0초 이전)과 끝의 Rodeo FX 로고(153.5초 이후)는 제외했습니다. 68개 기록 중 공정(와이프·분할·회색 모델·층 비교·에셋 카드)이 보이는 기록은 37개이고 나머지는 완성 화면만 나옵니다.",
     "media": "https://vfx-notes-media.meandfree23.workers.dev/"
+  },
+  {
+    "id": "transformers-age-of-extinction-ilm",
+    "number": "068",
+    "title": "트랜스포머: 사라진 시대 · 판 위에 겹쳐 쌓는 거대한 기계와 무너지는 도시",
+    "english": "Transformers: Age of Extinction · Behind the Magic",
+    "year": "2014",
+    "format": "영화",
+    "director": "마이클 베이",
+    "studio": "Industrial Light & Magic",
+    "date": "2026.12.26",
+    "duration": 188.0,
+    "tags": [
+      "CG 생물",
+      "대기·연기·불",
+      "3D 환경",
+      "CG 탈것",
+      "트래킹"
+    ],
+    "description": "영화 〈트랜스포머: 사라진 시대〉의 ILM 공식 'Behind the Magic' 릴이다. 릴 설명은 마이클 베이 감독의 영화를 위해 400명 넘는 인력이 만든 작업의 일부라고 소개한다. 화면에는 도로 판 위에 비행체와 연기 층이 조립되는 순서, 초록 막 세트와 흰 구조 모델, 회색 파편 화면, 여러 겹으로 벌린 합성 층, 초록 대체 모델이 나오고 나머지는 완성 화면이다.",
+    "summary": "농가 도로 위를 덮는 비행체, 촬영장에서 우주선 통로로 벗겨지는 층, 다리와 항구를 부수는 파편의 분해, 골짜기의 공룡과 우주 비행을 서른세 개 기록으로, 공정이 보이는 순간과 결과만 나온 순간을 구분해 읽습니다.",
+    "cuts": "data/transformers-age-of-extinction-ilm-cuts.json",
+    "thumbBase": "assets/thumbs/transformers-age-of-extinction-ilm",
+    "video": "https://www.youtube.com/watch?v=btn2tPxjisA",
+    "hero": "TF06",
+    "featured": [
+      "TF06",
+      "TF01",
+      "TF08",
+      "TF13",
+      "TF20",
+      "TF22"
+    ],
+    "analysis": "data/transformers-age-of-extinction-ilm-analysis.md",
+    "csv": "data/transformers-age-of-extinction-ilm-clips.csv",
+    "sources": [
+      {
+        "title": "Industrial Light & Magic · 공식 YouTube 릴",
+        "note": "Behind the Magic: The Visual Effects of 'Transformers Age of Extinction' · 2014-12-18 공개 / 분석 타임코드 기준",
+        "url": "https://www.youtube.com/watch?v=btn2tPxjisA"
+      }
+    ],
+    "provenance": "ILM 공식 YouTube 채널이 공개한 영화 VFX 릴을 기준으로 분석했습니다. 소스 1920×1080, 24fps, 약 3분 8초입니다. 감독은 릴 설명이 말한 마이클 베이로 적었습니다. 화면에는 공정 라벨이 없어 와이프, 겹쳐 놓은 판, 초록 막, 단색 모델의 내용과 순서로만 공정을 읽었습니다. 각 화면이 어떤 렌더 패스인지와 개별 소프트웨어는 확정하지 않았습니다.",
+    "method": "전체 1초 표본(시트 7장)과 0.5초 범위 시트 9장, 원본 해상도 확대 시트 3장을 보고 장면 변화 후보 검출(문턱 0.12)과 대조해 경계를 맞췄습니다. 빠른 움직임과 화면 안 겹치기가 많아 경계는 시각 근사입니다. 앞의 제목(4.2초 이전)과 끝의 로고(179초 이후)는 제외했습니다. 33개 기록 중 공정이 보이는 기록은 13개이고 나머지 20개는 완성 화면만 나옵니다. 숏 기준 공정 비율은 약 37%로 선정 기준 50%에 못 미쳤고, 함께 잰 다른 후보가 더 낮아 이 릴을 골랐습니다.",
+    "media": "https://vfx-notes-media.meandfree23.workers.dev/"
   }
 ]
