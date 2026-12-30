@@ -3424,5 +3424,50 @@
     "provenance": "DNEG 공식 YouTube 채널이 공개한 영화 브레이크다운 릴(DNEG·ReDefine 표기)을 기준으로 분석했습니다. 소스 1920×1080, 24fps, 약 3분 29초입니다. 감독명은 릴 설명에 없어 일반에 알려진 작품 정보로 적었습니다. 화면에는 공정 라벨이 없어 와이프 경계, 막 앞 촬영판, 회색 모형, 층이 쌓이는 순서로만 공정을 읽었고 렌더 패스 종류와 개별 소프트웨어는 확정하지 않았습니다.",
     "method": "전체 1초 표본, 0.5초 범위 시트 17장, 장면 변화 후보(문턱 0.08)를 대조해 경계를 맞췄습니다. 끝의 검은 화면(203.4초 이후)은 제외했습니다. 59개 기록 중 공정이 보이는 기록은 37개이고 나머지는 완성 화면만 나옵니다.",
     "media": "https://vfx-notes-media.meandfree23.workers.dev/"
+  },
+  {
+    "id": "alpine-a390-the-mill",
+    "number": "072",
+    "title": "알핀 A390",
+    "english": "The Mill · Alpine A390 · VFX Breakdown",
+    "year": "2025",
+    "format": "광고",
+    "director": "Nicolai Fuglsig (릴 설명 기준)",
+    "studio": "The Mill",
+    "date": "2026.12.30",
+    "duration": 145.04,
+    "tags": [
+      "CG 탈것",
+      "3D 환경",
+      "화면 합성",
+      "색·노출 조정",
+      "CG 생물"
+    ],
+    "description": "알핀 A390 광고의 The Mill 공식 VFX 브레이크다운 릴이다. 릴 설명은 감독을 Nicolai Fuglsig, 제작을 Wanda, 대행사를 Maison BETC로 소개하고 생성형 AI 없이 만들었다고 밝힌다. 2D·CG 컨셉, 도시 빌드, 장난감 차 콘티, 회색 프리비즈, 활주로 실차 촬영, 드론·로봇·화물차 자산, HUD 그래픽, 와이프 비교가 이어진다.",
+    "summary": "빈 활주로의 파란 차가 미래 도시의 추격을 지나 산길로 빠져나가기까지를 56개 기록으로 나눠, 컨셉·자산·와이프가 보이는 순간과 완성 화면만 나오는 순간을 구분해 읽습니다.",
+    "cuts": "data/alpine-a390-the-mill-cuts.json",
+    "thumbBase": "assets/thumbs/alpine-a390-the-mill",
+    "video": "https://www.youtube.com/watch?v=o9sWj0u0vJ4",
+    "hero": "AL12",
+    "featured": [
+      "AL09",
+      "AL12",
+      "AL19",
+      "AL37",
+      "AL42",
+      "AL47"
+    ],
+    "analysis": "data/alpine-a390-the-mill-analysis.md",
+    "csv": "data/alpine-a390-the-mill-clips.csv",
+    "sources": [
+      {
+        "title": "The Mill · 공식 YouTube 릴",
+        "note": "The Mill - Alpine 'A390' VFX Breakdown · 2026-12-06 공개 / 분석 타임코드 기준",
+        "url": "https://www.youtube.com/watch?v=o9sWj0u0vJ4"
+      }
+    ],
+    "provenance": "The Mill 공식 YouTube 채널(millchannel)의 브레이크다운 릴을 기준으로 분석했습니다. 소스 1920×1080, 25fps, 약 2분 25초입니다. 감독·제작·대행사와 '생성형 AI를 쓰지 않았다'는 내용은 릴 설명을 옮긴 것입니다. 구현 제안의 AI 활용은 새 장면을 만들 때의 선택지이며 원작 공정이 아닙니다. 연도는 릴 속 슬레이트의 2025 표기를 따랐습니다.",
+    "method": "전체 1초 표본, 0.5초 범위 시트, 0.2–0.3초 경계 시트, 장면 변화 후보(문턱 0.08)를 대조해 경계를 맞췄습니다. 앞 로고(6초 이전)와 끝 크레딧(121.95초 이후)은 제외했습니다. 56개 기록 중 공정이 보이는 기록은 39개입니다.",
+    "media": "https://vfx-notes-media.meandfree23.workers.dev/"
   }
 ]
