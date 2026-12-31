@@ -3469,5 +3469,50 @@
     "provenance": "The Mill 공식 YouTube 채널(millchannel)의 브레이크다운 릴을 기준으로 분석했습니다. 소스 1920×1080, 25fps, 약 2분 25초입니다. 감독·제작·대행사와 '생성형 AI를 쓰지 않았다'는 내용은 릴 설명을 옮긴 것입니다. 구현 제안의 AI 활용은 새 장면을 만들 때의 선택지이며 원작 공정이 아닙니다. 연도는 릴 속 슬레이트의 2025 표기를 따랐습니다.",
     "method": "전체 1초 표본, 0.5초 범위 시트, 0.2–0.3초 경계 시트, 장면 변화 후보(문턱 0.08)를 대조해 경계를 맞췄습니다. 앞 로고(6초 이전)와 끝 크레딧(121.95초 이후)은 제외했습니다. 56개 기록 중 공정이 보이는 기록은 39개입니다.",
     "media": "https://vfx-notes-media.meandfree23.workers.dev/"
+  },
+  {
+    "id": "severance-s2-ilm",
+    "number": "073",
+    "title": "세버런스 · 시즌 2",
+    "english": "Industrial Light & Magic · Severance Season 2 · Behind the Magic",
+    "year": "2025",
+    "format": "시리즈",
+    "director": "릴 설명에 표기 없음",
+    "studio": "Industrial Light & Magic",
+    "date": "2026.12.31",
+    "duration": 120.08,
+    "tags": [
+      "눈·겨울화",
+      "세트 확장",
+      "배경 교체",
+      "그린스크린",
+      "3D 환경"
+    ],
+    "description": "세버런스 시즌 2의 ILM 공식 'Behind the Magic' 릴이다. 초록 막과 로봇 팔 카메라로 찍은 복도 달리기가 완성 화면으로 바뀌는 과정, 사옥과 들판·호수·항만을 겨울로 바꾸는 와이프 비교, 창고를 방목장으로 넓히는 세트 확장, 부감으로 본 악단 그래픽이 이어진다.",
+    "summary": "멈추지 않고 달리는 복도 장면부터 눈 덮인 바깥 세계와 100% 그래픽까지를 35개 기록으로 나눠, 촬영판과 완성 화면이 어디에서 갈리는지 읽습니다.",
+    "cuts": "data/severance-s2-ilm-cuts.json",
+    "thumbBase": "assets/thumbs/severance-s2-ilm",
+    "video": "https://www.youtube.com/watch?v=KKT-MUDkDt0",
+    "hero": "SV15",
+    "featured": [
+      "SV02",
+      "SV13",
+      "SV15",
+      "SV21",
+      "SV30",
+      "SV31"
+    ],
+    "analysis": "data/severance-s2-ilm-analysis.md",
+    "csv": "data/severance-s2-ilm-clips.csv",
+    "sources": [
+      {
+        "title": "Industrial Light & Magic · 공식 YouTube 릴",
+        "note": "Behind the Magic | The Visual Effects of Severance · 2025-05-29 공개 / 분석 타임코드 기준",
+        "url": "https://www.youtube.com/watch?v=KKT-MUDkDt0"
+      }
+    ],
+    "provenance": "Industrial Light & Magic 공식 YouTube 채널의 릴을 기준으로 분석했습니다. 소스 1920×1080, 23.976fps, 약 2분입니다. 릴 설명은 ILM이 시즌 2를 작업했다고 소개하며 감독과 팀 명단은 적지 않았습니다. 구현 제안의 AI 활용은 새 장면을 만들 때의 선택지이며 원작 공정이 아닙니다.",
+    "method": "전체 1초 표본, 0.5초 범위 시트, 0.1–0.25초 경계 시트, 장면 변화 후보(문턱 0.08)를 대조해 경계를 맞췄습니다. 첫 검은 화면과 119.7초 이후는 제외했습니다. 35개 기록 중 공정이 보이는 기록은 31개입니다.",
+    "media": "https://vfx-notes-media.meandfree23.workers.dev/"
   }
 ]
