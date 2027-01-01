@@ -3514,5 +3514,55 @@
     "provenance": "Industrial Light & Magic 공식 YouTube 채널의 릴을 기준으로 분석했습니다. 소스 1920×1080, 23.976fps, 약 2분입니다. 릴 설명은 ILM이 시즌 2를 작업했다고 소개하며 감독과 팀 명단은 적지 않았습니다. 구현 제안의 AI 활용은 새 장면을 만들 때의 선택지이며 원작 공정이 아닙니다.",
     "method": "전체 1초 표본, 0.5초 범위 시트, 0.1–0.25초 경계 시트, 장면 변화 후보(문턱 0.08)를 대조해 경계를 맞췄습니다. 첫 검은 화면과 119.7초 이후는 제외했습니다. 35개 기록 중 공정이 보이는 기록은 31개입니다.",
     "media": "https://vfx-notes-media.meandfree23.workers.dev/"
+  },
+  {
+    "id": "the-uprising-outpost",
+    "number": "074",
+    "title": "업라이징",
+    "english": "Outpost VFX · The Uprising · VFX Breakdown",
+    "year": "2026",
+    "format": "영화",
+    "director": "Paul Greengrass",
+    "studio": "Outpost VFX",
+    "date": "2027.01.01",
+    "duration": 177.625,
+    "tags": [
+      "군중",
+      "배경 교체",
+      "3D 환경",
+      "세트 확장",
+      "대기·연기·불"
+    ],
+    "description": "〈업라이징〉의 Outpost VFX 공식 브레이크다운이다. 숲에 둘러싸인 촬영지를 평야와 구릉으로 여는 배경 교체, 비행장의 작은 성문 세트를 강가의 중세 도시로 키우는 3D 환경, 색으로 구분한 군중 패스, 파란 막 앞의 배를 강에 띄우는 합성이 이어진다.",
+    "summary": "14세기 봉기의 들판과 도시가 어떻게 세워졌는지를 40개 기록으로 나눠, 촬영판·회색 모델·군중 패스·완성 화면이 갈리는 지점을 읽습니다.",
+    "cuts": "data/the-uprising-outpost-cuts.json",
+    "thumbBase": "assets/thumbs/the-uprising-outpost",
+    "video": "https://www.youtube.com/watch?v=JuwyMxGPeEU",
+    "hero": "UP14",
+    "featured": [
+      "UP14",
+      "UP06",
+      "UP24",
+      "UP01",
+      "UP11",
+      "UP29"
+    ],
+    "analysis": "data/the-uprising-outpost-analysis.md",
+    "csv": "data/the-uprising-outpost-clips.csv",
+    "sources": [
+      {
+        "title": "Outpost VFX · 공식 YouTube 릴",
+        "note": "The Uprising | VFX Breakdown · 2026-12-03 공개 / 분석 타임코드 기준",
+        "url": "https://www.youtube.com/watch?v=JuwyMxGPeEU"
+      },
+      {
+        "title": "Motion Picture Association · The Credits",
+        "note": "감독 Paul Greengrass, 1381년 농민 봉기를 다룬 영화",
+        "url": "https://www.motionpictures.org/2026/09/from-plague-to-protest-writer-director-paul-greengrass-finds-urgent-relevance-in-his-andrew-garfield-led-the-uprising/"
+      }
+    ],
+    "provenance": "Outpost VFX 공식 YouTube 채널의 릴을 기준으로 분석했습니다. 소스 1920×1080, 24fps, 약 2분 58초입니다. 릴 설명은 1300년대 세계를 위해 400숏 넘는 VFX(전체 CG 환경, 세트 확장, 군중 작업 등)를 맡았고 VFX 슈퍼바이저는 Chris Antoniou, 프로덕션 VFX 슈퍼바이저는 Murray Barber라고 적었습니다. 감독은 적지 않아, 감독(Paul Greengrass)은 Motion Picture Association 기사로 확인했습니다. 화면에는 공정 라벨이 없습니다. 구현 제안의 AI 활용은 새 장면을 만들 때의 선택지이며 원작 공정이 아닙니다.",
+    "method": "전체 1초 표본, 0.5초 범위 시트, 원본 해상도 확대, 장면 변화 후보(문턱 0.08)를 대조해 경계를 맞췄습니다. 타이틀 화면(0–4.17초)과 끝 로고(173.25초 이후)는 제외했습니다. 40개 기록 중 공정이 보이는 기록은 29개입니다.",
+    "media": "https://vfx-notes-media.meandfree23.workers.dev/"
   }
 ]
