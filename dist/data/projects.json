@@ -3564,5 +3564,55 @@
     "provenance": "Outpost VFX 공식 YouTube 채널의 릴을 기준으로 분석했습니다. 소스 1920×1080, 24fps, 약 2분 58초입니다. 릴 설명은 1300년대 세계를 위해 400숏 넘는 VFX(전체 CG 환경, 세트 확장, 군중 작업 등)를 맡았고 VFX 슈퍼바이저는 Chris Antoniou, 프로덕션 VFX 슈퍼바이저는 Murray Barber라고 적었습니다. 감독은 적지 않아, 감독(Paul Greengrass)은 Motion Picture Association 기사로 확인했습니다. 화면에는 공정 라벨이 없습니다. 구현 제안의 AI 활용은 새 장면을 만들 때의 선택지이며 원작 공정이 아닙니다.",
     "method": "전체 1초 표본, 0.5초 범위 시트, 원본 해상도 확대, 장면 변화 후보(문턱 0.08)를 대조해 경계를 맞췄습니다. 타이틀 화면(0–4.17초)과 끝 로고(173.25초 이후)는 제외했습니다. 40개 기록 중 공정이 보이는 기록은 29개입니다.",
     "media": "https://vfx-notes-media.meandfree23.workers.dev/"
+  },
+  {
+    "id": "pepsi-the-choice-framestore",
+    "number": "075",
+    "title": "펩시 'The Choice'",
+    "english": "Framestore · Pepsi 'The Choice' · VFX Breakdown",
+    "year": "2026",
+    "format": "광고",
+    "director": "Taika Waititi (릴 설명 기준)",
+    "studio": "Framestore",
+    "date": "2027.01.02",
+    "duration": 125.291833,
+    "tags": [
+      "CG 생물",
+      "화면 합성",
+      "디지털 대역",
+      "그래픽 전환",
+      "색·노출 조정"
+    ],
+    "description": "펩시 광고 'The Choice'의 Framestore 공식 VFX 브레이크다운이다. 털옷 배우와 곰 실루엣 판을 둔 촬영, 실제 북극곰 참고 자료와 콘티, 뼈대·근육·털이 쌓이는 CG 곰, 태블릿 현장 미리보기, 공연장 전광판과 상담실 합성이 이어진다.",
+    "summary": "흰 시음실의 배우가 북극곰이 되기까지를 31개 기록으로 나눠, 현장에서 크기를 재는 일과 CG 층이 쌓이는 순간, 완성 화면만 나오는 순간을 구분해 읽습니다.",
+    "cuts": "data/pepsi-the-choice-framestore-cuts.json",
+    "thumbBase": "assets/thumbs/pepsi-the-choice-framestore",
+    "video": "https://www.youtube.com/watch?v=gSf7_d1-RuY",
+    "hero": "PC10",
+    "featured": [
+      "PC10",
+      "PC03",
+      "PC30",
+      "PC25",
+      "PC27",
+      "PC21"
+    ],
+    "analysis": "data/pepsi-the-choice-framestore-analysis.md",
+    "csv": "data/pepsi-the-choice-framestore-clips.csv",
+    "sources": [
+      {
+        "title": "Framestore · 공식 YouTube 릴",
+        "note": "Pepsi 'The Choice' VFX Breakdown · 2026-02-24 공개 / 분석 타임코드 기준",
+        "url": "https://www.youtube.com/watch?v=gSf7_d1-RuY"
+      },
+      {
+        "title": "Framestore · 작품 페이지",
+        "note": "릴 설명에 안내된 제작 뒷이야기 페이지(분석에는 쓰지 않음)",
+        "url": "https://www.framestore.com/work/choice"
+      }
+    ],
+    "provenance": "Framestore 공식 YouTube 채널의 릴을 기준으로 분석했습니다. 소스 1920×1080, 23.976fps, 약 2분 5초입니다. 감독(Taika Waititi)과 '완전 CG 북극곰'이라는 설명은 릴 설명을 옮긴 것입니다. 화면에는 공정 라벨이 없고, 현장 인물의 이름은 확인하지 않았습니다. 구현 제안의 AI 활용은 새 장면을 만들 때의 선택지이며 원작 공정이 아닙니다.",
+    "method": "전체 1초 표본, 0.5초 범위 시트, 원본 해상도 확대, 장면 변화 후보(문턱 0.08)를 대조해 경계를 맞췄습니다. 끝 로고(121.75초 이후)는 제외했고, 이어지는 현장 컷은 주제별로 묶었습니다. 31개 기록 중 공정이 보이는 기록은 26개입니다.",
+    "media": "https://vfx-notes-media.meandfree23.workers.dev/"
   }
 ]
